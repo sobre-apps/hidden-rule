@@ -1,0 +1,13 @@
+{
+  "name": "hidden-rule",
+  "version": "1.0.0",
+  "description": "Finds the wrong rule behind a student's math mistakes, and lets the student catch it out.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "evaluate": "node tools/evaluate.mjs 400 0.1",
+    "start": "python3 -m http.server 8000"
+  }
+}
