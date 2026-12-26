@@ -1,0 +1,935 @@
+{
+ "studentsPerRule": 400,
+ "slip": 0.1,
+ "skills": {
+  "subtraction": {
+   "rules": {
+    "correct": {
+     "adaptive": {
+      "found": 0.973,
+      "wrong": 0,
+      "questions": 4.2
+     },
+     "paper": {
+      "found": 0.973,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.96,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "no-rule": {
+     "adaptive": {
+      "found": 0.875,
+      "wrong": 0.045,
+      "questions": 6.5
+     },
+     "paper": {
+      "found": 0.98,
+      "wrong": 0.01,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.983,
+      "wrong": 0.003,
+      "questions": 8
+     }
+    },
+    "smaller-from-larger": {
+     "adaptive": {
+      "found": 0.998,
+      "wrong": 0,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.995,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.985,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "no-decrement": {
+     "adaptive": {
+      "found": 0.998,
+      "wrong": 0,
+      "questions": 3.3
+     },
+     "paper": {
+      "found": 0.99,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.99,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "zero-gives-bottom": {
+     "adaptive": {
+      "found": 0.998,
+      "wrong": 0.003,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.94,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.472,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "zero-gives-zero": {
+     "adaptive": {
+      "found": 0.993,
+      "wrong": 0,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.953,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.42,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "borrow-from-zero": {
+     "adaptive": {
+      "found": 0.993,
+      "wrong": 0,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.932,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.645,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "borrow-across-zero": {
+     "adaptive": {
+      "found": 0.988,
+      "wrong": 0,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.943,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.672,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "stops-at-zero": {
+     "adaptive": {
+      "found": 0.998,
+      "wrong": 0,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.953,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.645,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "quit-when-blank": {
+     "adaptive": {
+      "found": 1,
+      "wrong": 0,
+      "questions": 3.3
+     },
+     "paper": {
+      "found": 0.943,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.917,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "add-instead": {
+     "adaptive": {
+      "found": 1,
+      "wrong": 0,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.998,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.998,
+      "wrong": 0,
+      "questions": 8
+     }
+    }
+   }
+  },
+  "negatives": {
+   "rules": {
+    "correct": {
+     "adaptive": {
+      "found": 0.98,
+      "wrong": 0.003,
+      "questions": 4.2
+     },
+     "paper": {
+      "found": 0.96,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.95,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "no-rule": {
+     "adaptive": {
+      "found": 0.853,
+      "wrong": 0.092,
+      "questions": 7
+     },
+     "paper": {
+      "found": 0.993,
+      "wrong": 0.003,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.97,
+      "wrong": 0.01,
+      "questions": 8
+     }
+    },
+    "two-minuses-plus": {
+     "adaptive": {
+      "found": 0.983,
+      "wrong": 0,
+      "questions": 4.5
+     },
+     "paper": {
+      "found": 0.932,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.435,
+      "wrong": 0.005,
+      "questions": 8
+     }
+    },
+    "ignore-double-minus": {
+     "adaptive": {
+      "found": 0.988,
+      "wrong": 0,
+      "questions": 4.4
+     },
+     "paper": {
+      "found": 0.932,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.733,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "detached-minus": {
+     "adaptive": {
+      "found": 0.99,
+      "wrong": 0.003,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.985,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.9,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "drop-minus": {
+     "adaptive": {
+      "found": 0.99,
+      "wrong": 0.01,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.97,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.887,
+      "wrong": 0.005,
+      "questions": 8
+     }
+    },
+    "ignore-first-minus": {
+     "adaptive": {
+      "found": 1,
+      "wrong": 0,
+      "questions": 3.3
+     },
+     "paper": {
+      "found": 0.988,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.932,
+      "wrong": 0,
+      "questions": 8
+     }
+    }
+   }
+  },
+  "fractions": {
+   "rules": {
+    "correct": {
+     "adaptive": {
+      "found": 0.993,
+      "wrong": 0,
+      "questions": 4.1
+     },
+     "paper": {
+      "found": 0.96,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.973,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "no-rule": {
+     "adaptive": {
+      "found": 0.91,
+      "wrong": 0.015,
+      "questions": 6.4
+     },
+     "paper": {
+      "found": 0.98,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.983,
+      "wrong": 0.005,
+      "questions": 8
+     }
+    },
+    "add-across": {
+     "adaptive": {
+      "found": 1,
+      "wrong": 0,
+      "questions": 3.3
+     },
+     "paper": {
+      "found": 1,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.99,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "tops-unchanged": {
+     "adaptive": {
+      "found": 0.998,
+      "wrong": 0,
+      "questions": 3.3
+     },
+     "paper": {
+      "found": 0.973,
+      "wrong": 0.005,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.975,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "bigger-bottom": {
+     "adaptive": {
+      "found": 0.998,
+      "wrong": 0,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.97,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.983,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "bottoms-added": {
+     "adaptive": {
+      "found": 0.998,
+      "wrong": 0,
+      "questions": 3.3
+     },
+     "paper": {
+      "found": 0.988,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.975,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "multiply-instead": {
+     "adaptive": {
+      "found": 1,
+      "wrong": 0,
+      "questions": 3.3
+     },
+     "paper": {
+      "found": 0.993,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.99,
+      "wrong": 0,
+      "questions": 8
+     }
+    }
+   }
+  },
+  "decimals": {
+   "rules": {
+    "correct": {
+     "adaptive": {
+      "found": 0.97,
+      "wrong": 0.003,
+      "questions": 5.9
+     },
+     "paper": {
+      "found": 0.9,
+      "wrong": 0.033,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.81,
+      "wrong": 0.013,
+      "questions": 10
+     }
+    },
+    "no-rule": {
+     "adaptive": {
+      "found": 0.79,
+      "wrong": 0.205,
+      "questions": 7.5
+     },
+     "paper": {
+      "found": 0.995,
+      "wrong": 0.005,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.983,
+      "wrong": 0.018,
+      "questions": 10
+     }
+    },
+    "longer-is-larger": {
+     "adaptive": {
+      "found": 0.843,
+      "wrong": 0,
+      "questions": 6.6
+     },
+     "paper": {
+      "found": 0.588,
+      "wrong": 0.005,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.395,
+      "wrong": 0,
+      "questions": 10
+     }
+    },
+    "shorter-is-larger": {
+     "adaptive": {
+      "found": 0.752,
+      "wrong": 0.01,
+      "questions": 7.5
+     },
+     "paper": {
+      "found": 0.657,
+      "wrong": 0,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.085,
+      "wrong": 0.01,
+      "questions": 10
+     }
+    },
+    "two-wholes": {
+     "adaptive": {
+      "found": 0.98,
+      "wrong": 0,
+      "questions": 3.3
+     },
+     "paper": {
+      "found": 0.67,
+      "wrong": 0,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.84,
+      "wrong": 0,
+      "questions": 10
+     }
+    },
+    "align-right": {
+     "adaptive": {
+      "found": 0.973,
+      "wrong": 0.005,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.635,
+      "wrong": 0,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.748,
+      "wrong": 0.003,
+      "questions": 10
+     }
+    },
+    "point-stays": {
+     "adaptive": {
+      "found": 0.94,
+      "wrong": 0,
+      "questions": 4.9
+     },
+     "paper": {
+      "found": 0.73,
+      "wrong": 0,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.57,
+      "wrong": 0,
+      "questions": 10
+     }
+    },
+    "ten-adds-zero": {
+     "adaptive": {
+      "found": 0.948,
+      "wrong": 0,
+      "questions": 5.2
+     },
+     "paper": {
+      "found": 0.695,
+      "wrong": 0,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.275,
+      "wrong": 0.005,
+      "questions": 10
+     }
+    }
+   }
+  },
+  "order": {
+   "rules": {
+    "correct": {
+     "adaptive": {
+      "found": 0.973,
+      "wrong": 0,
+      "questions": 4.7
+     },
+     "paper": {
+      "found": 0.925,
+      "wrong": 0.005,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.865,
+      "wrong": 0.003,
+      "questions": 10
+     }
+    },
+    "no-rule": {
+     "adaptive": {
+      "found": 0.81,
+      "wrong": 0.16,
+      "questions": 7.9
+     },
+     "paper": {
+      "found": 0.99,
+      "wrong": 0.005,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.973,
+      "wrong": 0.028,
+      "questions": 10
+     }
+    },
+    "left-to-right": {
+     "adaptive": {
+      "found": 0.948,
+      "wrong": 0.003,
+      "questions": 5.5
+     },
+     "paper": {
+      "found": 0.618,
+      "wrong": 0,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.585,
+      "wrong": 0.005,
+      "questions": 10
+     }
+    },
+    "add-first": {
+     "adaptive": {
+      "found": 0.902,
+      "wrong": 0.095,
+      "questions": 4.6
+     },
+     "paper": {
+      "found": 0.853,
+      "wrong": 0.018,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.948,
+      "wrong": 0.005,
+      "questions": 10
+     }
+    },
+    "plus-before-minus": {
+     "adaptive": {
+      "found": 0.912,
+      "wrong": 0.018,
+      "questions": 6.4
+     },
+     "paper": {
+      "found": 0.755,
+      "wrong": 0.013,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.407,
+      "wrong": 0.02,
+      "questions": 10
+     }
+    },
+    "times-before-divide": {
+     "adaptive": {
+      "found": 0.895,
+      "wrong": 0.022,
+      "questions": 6.6
+     },
+     "paper": {
+      "found": 0.66,
+      "wrong": 0.003,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.29,
+      "wrong": 0.005,
+      "questions": 10
+     }
+    },
+    "letter-by-letter": {
+     "adaptive": {
+      "found": 0.907,
+      "wrong": 0.08,
+      "questions": 5.4
+     },
+     "paper": {
+      "found": 0.877,
+      "wrong": 0,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.59,
+      "wrong": 0.025,
+      "questions": 10
+     }
+    },
+    "power-on-all": {
+     "adaptive": {
+      "found": 0.973,
+      "wrong": 0,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.825,
+      "wrong": 0,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.48,
+      "wrong": 0,
+      "questions": 10
+     }
+    },
+    "square-is-double": {
+     "adaptive": {
+      "found": 0.965,
+      "wrong": 0,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.83,
+      "wrong": 0,
+      "questions": 10
+     },
+     "random": {
+      "found": 0.545,
+      "wrong": 0,
+      "questions": 10
+     }
+    }
+   }
+  },
+  "equations": {
+   "rules": {
+    "correct": {
+     "adaptive": {
+      "found": 0.985,
+      "wrong": 0,
+      "questions": 4.2
+     },
+     "paper": {
+      "found": 0.973,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.958,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "no-rule": {
+     "adaptive": {
+      "found": 0.907,
+      "wrong": 0.022,
+      "questions": 6.5
+     },
+     "paper": {
+      "found": 0.983,
+      "wrong": 0.005,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.98,
+      "wrong": 0.015,
+      "questions": 8
+     }
+    },
+    "keep-sign": {
+     "adaptive": {
+      "found": 0.995,
+      "wrong": 0,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.983,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.988,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "subtract-coefficient": {
+     "adaptive": {
+      "found": 0.995,
+      "wrong": 0.003,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.973,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.922,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "divide-one-term": {
+     "adaptive": {
+      "found": 1,
+      "wrong": 0,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.917,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.845,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "conjoin": {
+     "adaptive": {
+      "found": 0.993,
+      "wrong": 0,
+      "questions": 3.4
+     },
+     "paper": {
+      "found": 0.835,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.01,
+      "wrong": 0.003,
+      "questions": 8
+     }
+    },
+    "stop-early": {
+     "adaptive": {
+      "found": 0.998,
+      "wrong": 0,
+      "questions": 3.3
+     },
+     "paper": {
+      "found": 0.948,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.815,
+      "wrong": 0,
+      "questions": 8
+     }
+    },
+    "glued-digits": {
+     "adaptive": {
+      "found": 0.993,
+      "wrong": 0,
+      "questions": 3.5
+     },
+     "paper": {
+      "found": 0.92,
+      "wrong": 0,
+      "questions": 8
+     },
+     "random": {
+      "found": 0.177,
+      "wrong": 0,
+      "questions": 8
+     }
+    }
+   }
+  }
+ },
+ "withRule": {
+  "adaptive": {
+   "students": 15200,
+   "found": 0.969,
+   "wrongRule": 0.007,
+   "noVerdict": 0.025,
+   "questions": 4.02
+  },
+  "paper": {
+   "students": 15200,
+   "found": 0.877,
+   "wrongRule": 0.001,
+   "noVerdict": 0.121,
+   "questions": 8.68
+  },
+  "random": {
+   "students": 15200,
+   "found": 0.686,
+   "wrongRule": 0.002,
+   "noVerdict": 0.312,
+   "questions": 8.68
+  }
+ },
+ "soundStudents": {
+  "adaptive": {
+   "students": 2400,
+   "found": 0.979,
+   "wrongRule": 0.001,
+   "noVerdict": 0.02,
+   "questions": 4.55
+  },
+  "paper": {
+   "students": 2400,
+   "found": 0.948,
+   "wrongRule": 0.006,
+   "noVerdict": 0.045,
+   "questions": 8.67
+  }
+ },
+ "guessingStudents": {
+  "adaptive": {
+   "students": 2400,
+   "found": 0.858,
+   "wrongRule": 0.09,
+   "noVerdict": 0.052,
+   "questions": 6.97
+  },
+  "paper": {
+   "students": 2400,
+   "found": 0.987,
+   "wrongRule": 0.005,
+   "noVerdict": 0.009,
+   "questions": 8.67
+  }
+ }
+}
